@@ -1,5 +1,7 @@
 # 🌱 Aura - Greenhouse AI Monitoring System
 
+<center> <img width="1024" height="918" alt="Aura" src="https://github.com/user-attachments/assets/a48bd31c-cd58-4040-a4cd-ad3f14f74ea8" /> </center>
+
 An intelligent IoT-based greenhouse monitoring system that collects real-time environmental data from sensors, analyzes it using Google Gemini AI, provides actionable advice, summarizes email alerts, and displays information on a TFT screen with visual and audible indicators. The system helps optimize greenhouse conditions for plant growth, detects issues early, and notifies users via integrated alerts.  
 The system runs on an ESP32 microcontroller for sensor data collection and display, with a Python backend for AI analysis and MQTT communication. It's designed for hobbyists, farmers, or researchers interested in automated greenhouse management.
 
